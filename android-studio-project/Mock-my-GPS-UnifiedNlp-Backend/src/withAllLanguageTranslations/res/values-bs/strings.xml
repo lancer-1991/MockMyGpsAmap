@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ismijavaj moju GPS UnifiedNlp Pozadinski sistem</string>
+    <string name="locationservice_permission_label">Ismijavaj moju GPS UnifiedNlp Lokacijska usluga</string>
+    <string name="locationservice_permission_description">Dozvola nivoa potpisa, potrebna za Mock my GPS da pruži ažuriranja lokacije za svoje UnifiedNlp Pozadinski sistem.</string>
+    <string name="backendservice_summary">Upotrebe "Ismijavaj moju GPS" kao pružatelj pozadinske lokacije dok je njegova usluga aktivna.</string>
+    <string name="pref_settings_title">Postavke</string>
+    <string name="pref_timeadvance_title">Vremenski avans (ms).</string>
+    <string name="pref_timeadvance_summary">Broj milisekundi koji se dodaju timestampu svih ažuriranja lokacije. Dovoljno velika vrijednost trebala bi osigurati da se svi ostali pozadinski pružatelji usluga zanemare dok je mocking aktivan.:</string>
+</resources>

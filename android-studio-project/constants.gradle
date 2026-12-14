@@ -1,0 +1,41 @@
+project.ext {
+    targetSdk  = 35
+    compileSdk = 35
+
+    buildToolsVersion = '35.0.0'
+    javaVersion       = JavaVersion.VERSION_1_8
+
+    base_versionCode                     = Integer.parseInt("002050300", 10)  //Integer.MAX_VALUE == 2147483647
+    base_versionName                     = '002.05.03'
+
+    app_applicationId                    = 'com.github.warren_bank.mock_location'
+    app_aosp_minSdk                      = 4
+    app_aosp_versionCode                 = project.ext.base_versionCode + project.ext.app_aosp_minSdk
+    app_aosp_versionName                 = String.format("%s-%02dAPI", project.ext.base_versionName, project.ext.app_aosp_minSdk)
+
+    app_aosp_withFileChooser_minSdk      = 9
+    app_aosp_withFileChooser_versionCode = project.ext.base_versionCode + project.ext.app_aosp_withFileChooser_minSdk
+    app_aosp_withFileChooser_versionName = String.format("%s-%02dAPI", project.ext.base_versionName, project.ext.app_aosp_withFileChooser_minSdk)
+
+    app_aosp_withSAF_minSdk              = 19
+    app_aosp_withSAF_versionCode         = project.ext.base_versionCode + project.ext.app_aosp_withSAF_minSdk
+    app_aosp_withSAF_versionName         = String.format("%s-%02dAPI", project.ext.base_versionName, project.ext.app_aosp_withSAF_minSdk)
+
+    app_gms_minSdk                       = 19
+    app_gms_versionCode                  = project.ext.base_versionCode + project.ext.app_gms_minSdk
+    app_gms_versionName                  = String.format("%s-%02dAPI", project.ext.base_versionName, project.ext.app_gms_minSdk)
+
+    app_hms_minSdk                       = 19
+    app_hms_versionCode                  = project.ext.base_versionCode + project.ext.app_hms_minSdk
+    app_hms_versionName                  = String.format("%s-%02dAPI", project.ext.base_versionName, project.ext.app_hms_minSdk)
+
+    nlp_applicationId                    = 'com.github.warren_bank.mock_location.service.microg_nlp_backend'
+    nlp_minSdk                           = 9
+    nlp_versionCode                      = project.ext.base_versionCode + project.ext.nlp_minSdk
+    nlp_versionName                      = String.format("%s-%02dAPI", project.ext.base_versionName, project.ext.nlp_minSdk)
+
+    shh_applicationId                    = 'com.github.warren_bank.mock_location.silently'
+    shh_minSdk                           = 1
+    shh_versionCode                      = project.ext.base_versionCode + project.ext.shh_minSdk
+    shh_versionName                      = String.format("%s-%02dAPI", project.ext.base_versionName, project.ext.shh_minSdk)
+}

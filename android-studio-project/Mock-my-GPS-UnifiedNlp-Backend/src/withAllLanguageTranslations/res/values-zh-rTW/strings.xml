@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">嘲笑我的 GPS UnifiedNlp 後端</string>
+    <string name="locationservice_permission_label">嘲笑我的 GPS UnifiedNlp 位置服務</string>
+    <string name="locationservice_permission_description">「Signature Level」權限，此為 Mock my 所必需 GPS 向其提供位置更新 UnifiedNlp 後端.</string>
+    <string name="backendservice_summary">用途 "嘲笑我的 GPS" 在其服務處於活躍狀態時，作為後端位置提供者.</string>
+    <string name="pref_settings_title">設定</string>
+    <string name="pref_timeadvance_title">時間快進 (ms).</string>
+    <string name="pref_timeadvance_summary">添加至所有位置更新時間戳的毫秒數。設定足夠大的數值，可確保在模擬功能啟用期間，所有其他後端供應商均被忽略:</string>
+</resources>

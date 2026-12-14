@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Тихо посмеяться</string>
+    <string name="pref_settings_title">Настройки</string>
+    <string name="pref_purpose_array_names_1">Постоянная должность</string>
+    <string name="pref_purpose_array_names_2">Направление путешествия</string>
+    <string name="pref_purpose_title">Цель</string>
+    <string name="pref_purpose_summary">выберите цель..</string>
+    <string name="pref_force_start_title">Принудительный запуск</string>
+    <string name="pref_force_start_summary_on" >Запустить службу имитации в фоновом режиме.</string>
+    <string name="pref_force_start_summary_off">Откройте приложение, чтобы вручную запустить службу имитации.</string>
+    <string name="pref_trip_duration_seconds_title">Продолжительность поездки (секунды)).</string>
+    <string name="pref_trip_duration_seconds_summary">Количество секунд, в течение которых будет выполняться симуляция поездки до достижения пункта назначения:</string>
+</resources>

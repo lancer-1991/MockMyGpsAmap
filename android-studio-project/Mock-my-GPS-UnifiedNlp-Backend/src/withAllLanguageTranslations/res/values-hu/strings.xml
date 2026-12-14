@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gúnyolódj rajtam GPS UnifiedNlp Háttérrendszer</string>
+    <string name="locationservice_permission_label">Gúnyolódj rajtam GPS UnifiedNlp Helymeghatározási szolgáltatás</string>
+    <string name="locationservice_permission_description">„Signature Level” jogosultság, amely a Mock my használatához szükséges GPS hogy helyadatokat szolgáltasson a UnifiedNlp Háttérrendszer.</string>
+    <string name="backendservice_summary">Felhasználási területek "Gúnyolódj rajtam GPS" háttér-helymeghatározóként, amíg a szolgáltatása aktív.</string>
+    <string name="pref_settings_title">Beállítások</string>
+    <string name="pref_timeadvance_title">Időelőrehaladás (ms).</string>
+    <string name="pref_timeadvance_summary">Az összes helyfrissítés időbélyegéhez hozzáadott milliszekundumok száma. Egy kellően nagy érték biztosítja, hogy a szimulálás aktív állapotában az összes többi háttérszolgáltató figyelmen kívül maradjon:</string>
+</resources>

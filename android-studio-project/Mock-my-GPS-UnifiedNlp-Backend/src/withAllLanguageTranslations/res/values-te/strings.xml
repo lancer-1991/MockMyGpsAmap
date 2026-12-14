@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">నాను అనుకరించు GPS UnifiedNlp బ్యాకెండ్</string>
+    <string name="locationservice_permission_label">నాను అనుకరించు GPS UnifiedNlp స్థాన సేవ</string>
+    <string name="locationservice_permission_description">మాక్ చేయడానికి అవసరమైన సిగ్నేచర్ లెవెల్ అనుమతి GPS దాని అప్‌డేట్‌లను అందించడానికి UnifiedNlp బ్యాకెండ్.</string>
+    <string name="backendservice_summary">ఉపయోగాలు "నాను అనుకరించు GPS" దాని సేవ చురుకుగా ఉన్నప్పుడు ఒక బ్యాకెండ్ లొకేషన్ ప్రొవైడర్‌గా.</string>
+    <string name="pref_settings_title">సెట్టింగ్‌లు</string>
+    <string name="pref_timeadvance_title">సమయ ముందస్తు (ms).</string>
+    <string name="pref_timeadvance_summary">అన్ని లొకేషన్ అప్‌డేట్‌ల టైమ్‌స్టాంప్‌కు జోడించబడిన మిల్లీసెకన్ల సంఖ్య. మాకింగ్ యాక్టివ్‌గా ఉన్నప్పుడు, ఇతర అన్ని బ్యాకెండ్ ప్రొవైడర్లు పట్టించుకోబడకుండా ఉండేందుకు తగినంత పెద్ద విలువ నిర్ధారించాలి.:</string>
+</resources>

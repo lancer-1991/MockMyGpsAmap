@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اسخر مني GPS UnifiedNlp الخلفية</string>
+    <string name="locationservice_permission_label">اسخر مني GPS UnifiedNlp خدمة تحديد الموقع</string>
+    <string name="locationservice_permission_description">إذن \"مستوى التوقيع\"، مطلوب لتشغيل \"Mock my\" GPS لتزويد عملائها بمعلومات محدثة عن المواقع UnifiedNlp الخلفية.</string>
+    <string name="backendservice_summary">الاستخدامات "اسخر مني GPS" كمزود للموقع في الخلفية أثناء تشغيل الخدمة.</string>
+    <string name="pref_settings_title">الإعدادات</string>
+    <string name="pref_timeadvance_title">تقديم الوقت (ms).</string>
+    <string name="pref_timeadvance_summary">عدد المللي ثانية المضافة إلى الطابع الزمني لجميع تحديثات الموقع. ومن شأن قيمة كبيرة بما يكفي أن تضمن تجاهل جميع مزودي الخدمات الخلفية الآخرين أثناء تفعيل المحاكاة:</string>
+</resources>

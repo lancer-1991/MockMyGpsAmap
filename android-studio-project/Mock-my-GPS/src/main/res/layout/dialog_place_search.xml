@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FFFFFF" android:fitsSystemWindows="true" android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:paddingHorizontal="4dp" android:paddingVertical="8dp">
+        <Button
+            android:id="@+id/place_cancel" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="60dp" android:layout_height="48dp"
+            android:padding="0dp" android:text="取消" android:textColor="#465B63" android:textSize="16sp" />
+        <LinearLayout
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp"
+            android:gravity="center_vertical" android:background="@drawable/place_search_field">
+            <EditText
+                android:id="@+id/place_query" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="match_parent" android:paddingStart="12dp" android:paddingEnd="4dp"
+                android:background="@null" android:hint="搜索地名或地址" android:textSize="16sp"
+                android:textColor="#182A37" android:textColorHint="#5B7075" android:singleLine="true"
+                android:imeOptions="actionSearch|flagNoExtractUi" android:inputType="textPostalAddress" />
+            <ImageButton
+                android:id="@+id/place_clear" android:layout_width="48dp" android:layout_height="48dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless" android:visibility="gone"
+                android:src="@android:drawable/ic_menu_close_clear_cancel" android:tint="#57716F"
+                android:padding="13dp" android:scaleType="fitCenter" android:contentDescription="清空搜索内容" />
+        </LinearLayout>
+        <Button
+            android:id="@+id/place_submit" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="60dp" android:layout_height="48dp" android:padding="0dp"
+            android:text="搜索" android:textSize="16sp" android:textColor="#087F74" android:textStyle="bold" />
+    </LinearLayout>
+    <ProgressBar
+        android:id="@+id/place_progress" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="4dp"
+        android:indeterminate="true" android:indeterminateTint="#087F74" android:visibility="gone" />
+    <TextView
+        android:id="@+id/place_status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="20dp" android:paddingVertical="16dp" android:gravity="center"
+        android:accessibilityLiveRegion="polite" android:textColor="#546C76" android:textSize="15sp" />
+    <ListView
+        android:id="@+id/place_results" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:divider="#E2EBE9" android:dividerHeight="1dp" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">என் மீது கேலி செய் GPS UnifiedNlp பின்தளம்</string>
+    <string name="locationservice_permission_label">என் மீது கேலி செய் GPS UnifiedNlp இருப்பிடம் சேவை</string>
+    <string name="locationservice_permission_description">Mock my-க்குத் தேவையான சிக்னேச்சர் லெவல் அனுமதி GPS அதன் இருப்பிடப் புதுப்பிப்புகளை வழங்குவதற்கு UnifiedNlp பின்தளம்.</string>
+    <string name="backendservice_summary">பயன்கள் "என் மீது கேலி செய் GPS" அதன் சேவை செயலில் இருக்கும்போது ஒரு பின்னணி இருப்பிட வழங்குநராக.</string>
+    <string name="pref_settings_title">அமைப்புகள்</string>
+    <string name="pref_timeadvance_title">நேர முன்பணம் (ms).</string>
+    <string name="pref_timeadvance_summary">அனைத்து இருப்பிடப் புதுப்பிப்புகளின் நேர முத்திரையில் சேர்க்கப்படும் மில்லிவினாடிகளின் எண்ணிக்கை. போலி இயங்குதல் செயலில் இருக்கும்போது, மற்ற அனைத்துப் பின்னணி வழங்குநர்களும் புறக்கணிக்கப்படுவதை போதுமான அளவு பெரிய மதிப்பு உறுதி செய்யும்.:</string>
+</resources>

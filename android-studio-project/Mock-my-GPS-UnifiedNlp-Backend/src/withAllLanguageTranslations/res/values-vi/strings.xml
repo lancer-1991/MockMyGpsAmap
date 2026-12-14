@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chế giễu tôi GPS UnifiedNlp Hệ thống phía máy chủ</string>
+    <string name="locationservice_permission_label">Chế giễu tôi GPS UnifiedNlp Dịch vụ định vị</string>
+    <string name="locationservice_permission_description">Quyền truy cập cấp Signature, bắt buộc đối với Mock my GPS để cung cấp thông tin cập nhật về vị trí cho UnifiedNlp Hệ thống phía máy chủ.</string>
+    <string name="backendservice_summary">Công dụng "Chế giễu tôi GPS" với tư cách là nhà cung cấp vị trí phía máy chủ trong khi dịch vụ của nó đang hoạt động.</string>
+    <string name="pref_settings_title">Cài đặt</string>
+    <string name="pref_timeadvance_title">Chuyển nhanh (ms).</string>
+    <string name="pref_timeadvance_summary">Số mili giây được cộng vào dấu thời gian của tất cả các bản cập nhật vị trí. Một giá trị đủ lớn sẽ đảm bảo rằng tất cả các nhà cung cấp nền tảng khác sẽ bị bỏ qua trong khi tính năng mô phỏng đang hoạt động:</string>
+</resources>

@@ -1,0 +1,10 @@
+{
+  "maven_url": "https://repo.maven.apache.org/maven2/com/amap/api/3dmap-location-search/11.3.100_loc11.3.101_sea9.8.1/3dmap-location-search-11.3.100_loc11.3.101_sea9.8.1.jar",
+  "maven_sha256": "4a3bf1c9863a8853908cb8a5c9d0bf274d894dc3affcf0e38009402c8c2387a6",
+  "archive": "AMap_Android_SDK_All.zip",
+  "sha256": "13d22311a78ff4c133c85ceca577f9c3a36bc04e2f76be4320f20211f5ef95a4",
+  "nested_archive": "AMap3DMap_AMapSearch_AMapLocation.zip",
+  "jar": "AMap3DMap_11.3.100_AMapSearch_9.8.1_AMapLocation_11.3.101_20260924.jar",
+  "map_version": "11.3.100",
+  "abis": ["arm64-v8a", "armeabi-v7a"]
+}

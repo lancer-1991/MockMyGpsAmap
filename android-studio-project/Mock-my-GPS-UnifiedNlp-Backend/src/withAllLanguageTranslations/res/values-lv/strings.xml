@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Izsmēj mani GPS UnifiedNlp Aizmugure</string>
+    <string name="locationservice_permission_label">Izsmēj mani GPS UnifiedNlp Atrašanās vietas noteikšana</string>
+    <string name="locationservice_permission_description">Atļauja „Signature Level“, kas nepieciešama, lai izmantotu „Mock my“ GPS lai nodrošinātu atrašanās vietas atjauninājumus saviem UnifiedNlp Aizmugure.</string>
+    <string name="backendservice_summary">Lietošanas veidi "Izsmēj mani GPS" kā aizmugures atrašanās vietas nodrošinātājs, kamēr tā pakalpojums ir aktīvs.</string>
+    <string name="pref_settings_title">Iestatījumi</string>
+    <string name="pref_timeadvance_title">Laika nobīde (ms).</string>
+    <string name="pref_timeadvance_summary">Milisekunžu skaits, kas tiek pieskaitīts visu atrašanās vietas atjauninājumu laika zīmogam. Pietiekami liela vērtība nodrošina, ka visi pārējie aizmugures pakalpojumu sniedzēji tiek ignorēti, kamēr ir ieslēgta simulēšana:</string>
+</resources>

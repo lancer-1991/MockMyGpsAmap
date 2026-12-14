@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Посмейтесь надо мной GPS UnifiedNlp бэкэнд</string>
+    <string name="locationservice_permission_label">Посмейтесь надо мной GPS UnifiedNlp Служба определения местоположения</string>
+    <string name="locationservice_permission_description">Разрешение уровня «Signature», необходимое для Mock my GPS предоставлять информацию о местоположении своим UnifiedNlp бэкэнд.</string>
+    <string name="backendservice_summary">Области применения "Посмейтесь надо мной GPS" в качестве поставщика местоположения на стороне сервера, пока его служба активна.</string>
+    <string name="pref_settings_title">Настройки</string>
+    <string name="pref_timeadvance_title">Переход во времени (ms).</string>
+    <string name="pref_timeadvance_summary">Количество миллисекунд, добавляемое к временной метке всех обновлений местоположения. Достаточно большое значение должно гарантировать, что все остальные бэкэнд-провайдеры будут игнорироваться, пока включена имитация:</string>
+</resources>

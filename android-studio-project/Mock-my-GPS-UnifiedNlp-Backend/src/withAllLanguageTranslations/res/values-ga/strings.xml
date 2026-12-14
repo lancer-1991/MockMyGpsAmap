@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Déan magadh fúm GPS UnifiedNlp Cúlchóras</string>
+    <string name="locationservice_permission_label">Déan magadh fúm GPS UnifiedNlp Seirbhís Suímh</string>
+    <string name="locationservice_permission_description">Ceadú Leibhéal Síniú, riachtanach do Aithris mo GPS nuashonruithe suímh a sholáthar dá UnifiedNlp Cúlchóras.</string>
+    <string name="backendservice_summary">Úsáidí "Déan magadh fúm GPS" mar sholáthraí suímh chúl-eagair fad is atá a sheirbhís gníomhach.</string>
+    <string name="pref_settings_title">Socruithe</string>
+    <string name="pref_timeadvance_title">Réamhíocaíocht ama (ms).</string>
+    <string name="pref_timeadvance_summary">Líon na milleasoicindí a chuirtear le stampa ama gach nuashonraithe suímh. Ba cheart do luach mór go leor a chinntiú go ndéantar neamhaird de gach soláthraí cúlra eile fad is a bhíonn an bréag-shamhaltú gníomhach.:</string>
+</resources>

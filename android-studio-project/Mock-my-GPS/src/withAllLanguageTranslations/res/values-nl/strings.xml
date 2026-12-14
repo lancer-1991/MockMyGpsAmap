@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE resources [
+  <!ENTITY lat_lon        "Breedtegraad, lengtegraad">
+  <!ENTITY fixed_position "Vaste functie">
+  <!ENTITY trip           "Reis">
+  <!ENTITY origin         "Herkomst">
+  <!ENTITY destination    "Bestemming">
+]>
+<resources>
+    <string name="app_name">Mij uitlachen GPS</string>
+    <string name="geo_intent_menu_title">Gebruik Geo-Intent voor:</string>
+    <string name="geo_intent_option_1">&fixed_position;</string>
+    <string name="geo_intent_option_2">&trip; - &origin;</string>
+    <string name="geo_intent_option_3">&trip; - &destination;</string>
+    <string name="geo_intent_option_4">Nieuwe bladwijzer</string>
+    <string name="MainActivity_actionbar_item_1">Bladwijzer opslaan</string>
+    <string name="MainActivity_actionbar_item_2">Bladwijzers</string>
+    <string name="MainActivity_actionbar_item_3">Voorkeuren</string>
+    <string name="MainActivity_tab_1_label">&fixed_position;</string>
+    <string name="MainActivity_tab_2_label">&trip; Simulatie</string>
+    <string name="save_bookmark_menu_title">Locatie opslaan:</string>
+    <string name="save_bookmark_option_1">&origin;</string>
+    <string name="save_bookmark_option_2">&destination;</string>
+    <string name="FixedPositionActivity_field_1">Locatie:\n<small>(&lat_lon;)</small></string>
+    <string name="TripSimulationActivity_field_1">&origin;:\n<small>(&lat_lon;)</small></string>
+    <string name="TripSimulationActivity_field_2">&destination;:\n<small>(&lat_lon;)</small></string>
+    <string name="TripSimulationActivity_field_3">Duur:\n<small>(seconden)</small></string>
+    <string name="BookmarksActivity_actionbar_item_1">Toevoegen</string>
+    <string name="BookmarksActivity_actionbar_item_2">Back-up</string>
+    <string name="BookmarksActivity_actionbar_item_3">Herstellen</string>
+    <string name="open_bookmark_menu_title">Gebruik bladwijzer voor:</string>
+    <string name="edit_bookmark_field_1">Titel:</string>
+    <string name="edit_bookmark_field_2">Locatie:\n<small>(&lat_lon;)</small></string>
+    <string name="PreferencesActivity_heading_1">Algemeen</string>
+    <string name="PreferencesActivity_field_1">Tijd (ms) tussen elke update:</string>
+    <string name="PreferencesActivity_field_2">Aantal keren dat de locatie moet worden gesimuleerd:\n<small>(0 = doorgaan totdat expliciet wordt gestopt)</small></string>
+    <string name="PreferencesActivity_field_3">Joystick weergeven:</string>
+    <string name="PreferencesActivity_field_4">Joystick lat/lon toename:</string>
+    <string name="PreferencesActivity_field_5">Bestemming als vaste positie behouden:</string>
+    <string name="label_button_start">START</string>
+    <string name="label_button_stop">STOP</string>
+    <string name="label_button_update">UPDATE</string>
+    <string name="label_button_cancel">ANNULEREN</string>
+    <string name="label_button_delete">VERWIJDEREN</string>
+    <string name="label_button_save">BEWAREN</string>
+    <string name="error_geo_intent">De geo-intentie kon niet worden geparseerd \'%s\'.</string>
+    <string name="error_number_format">Het getal kon niet worden geparseerd \'%s\'.</string>
+    <string name="error_location_format">De locatie kon niet worden geparseerd \'%s\'.</string>
+    <string name="error_bookmarkitem_exists">Deze bladwijzer bestaat al \'%s\'.</string>
+    <string name="error_missing_required_value">Fout: vereiste waarde ontbreekt</string>
+    <string name="error_add_bookmarkitem">Fout: nieuwe bladwijzer kan niet worden toegevoegd</string>
+    <string name="notification_service_ticker">Mij uitlachen GPS: hardlopen</string>
+    <string name="notification_service_content_line1">Mij uitlachen GPS</string>
+    <!--
+    <string name="notification_service_content_line2">Klik om te openen. Klik op ‘Sluiten’ om te stoppen.</string>
+    -->
+    <string name="notification_service_content_line2">Klik om te openen.</string>
+</resources>

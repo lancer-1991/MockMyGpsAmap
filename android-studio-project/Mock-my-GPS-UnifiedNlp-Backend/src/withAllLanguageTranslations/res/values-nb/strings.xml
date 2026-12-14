@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gjør narr av meg GPS UnifiedNlp Backend</string>
+    <string name="locationservice_permission_label">Gjør narr av meg GPS UnifiedNlp Posisjonstjeneste</string>
+    <string name="locationservice_permission_description">Tillatelse på signaturnivå, påkrevd for Mock my GPS for å gi posisjonsoppdateringer til sine UnifiedNlp Backend.</string>
+    <string name="backendservice_summary">Bruksområder "Gjør narr av meg GPS" som leverandør av backend-lokasjoner mens tjenesten er aktiv.</string>
+    <string name="pref_settings_title">Innstillinger</string>
+    <string name="pref_timeadvance_title">Tidsforskyvning (ms).</string>
+    <string name="pref_timeadvance_summary">Antall millisekunder som legges til tidsstemplet for alle posisjonsoppdateringer. En tilstrekkelig stor verdi bør sikre at alle andre backend-leverandører ignoreres mens simuleringen er aktiv:</string>
+</resources>

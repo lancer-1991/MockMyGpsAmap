@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Imsaħli GPS UnifiedNlp Warrani</string>
+    <string name="locationservice_permission_label">Imsaħli GPS UnifiedNlp Servizz ta\' Lokazzjoni</string>
+    <string name="locationservice_permission_description">Permess ta\' Livell tas-Sinjatura, meħtieġ għal Mock my GPS biex jipprovdi aġġornamenti tal-lokazzjoni tiegħu UnifiedNlp Warrani.</string>
+    <string name="backendservice_summary">Użi "Imsaħli GPS" bħala fornitur ta\' post fil-backend waqt li s-servizz tiegħu huwa attiv.</string>
+    <string name="pref_settings_title">Issettjarijiet</string>
+    <string name="pref_timeadvance_title">Avvanz fil-Ħin (ms).</string>
+    <string name="pref_timeadvance_summary">In-numru ta\' millisekondi miżjuda mat-timestamp ta\' kull aġġornament tal-lokazzjoni. Valur biżżejjed kbir għandu jiżgura li l-fornituri l-oħra kollha tal-backend jiġu injorati waqt li l-mocking ikun attiv.:</string>
+</resources>

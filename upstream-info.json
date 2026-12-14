@@ -1,0 +1,9 @@
+{
+  "project": "https://github.com/warren-bank/Android-Mock-Location",
+  "tag": "service/v02.05.03",
+  "commit": "142eb1b0262a3a17a34bc8266ca306c317e853b0",
+  "source_archive_sha256": "19ec4e728af0560747df1b2db257a09993c560ca73c849d52c4b1a73401ed525",
+  "modification_date": "2026-12-14",
+  "app_package": "com.locationlab.fixedpoint",
+  "source_namespace": "com.github.warren_bank.mock_location"
+}

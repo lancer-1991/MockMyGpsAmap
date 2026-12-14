@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">मेरा मज़ाक उड़ाओ GPS UnifiedNlp बैकएंड</string>
+    <string name="locationservice_permission_label">मेरा मज़ाक उड़ाओ GPS UnifiedNlp स्थान सेवा</string>
+    <string name="locationservice_permission_description">सिग्नेचर लेवल अनुमति, मॉक माई के लिए आवश्यक GPS अपने को स्थान अपडेट प्रदान करने के लिए UnifiedNlp बैकएंड.</string>
+    <string name="backendservice_summary">उपयोग "मेरा मज़ाक उड़ाओ GPS" जब इसकी सेवा सक्रिय हो, तब एक बैकएंड लोकेशन प्रदाता के रूप में.</string>
+    <string name="pref_settings_title">सेटिंग्स</string>
+    <string name="pref_timeadvance_title">समय अग्रिम (ms).</string>
+    <string name="pref_timeadvance_summary">सभी लोकेशन अपडेट्स के टाइमस्टैम्प में जोड़े जाने वाले मिलीसेकंडों की संख्या। पर्याप्त बड़ा मान यह सुनिश्चित करेगा कि मॉकिंग सक्रिय होने पर अन्य सभी बैकएंड प्रदाताओं को अनदेखा किया जाए।:</string>
+</resources>

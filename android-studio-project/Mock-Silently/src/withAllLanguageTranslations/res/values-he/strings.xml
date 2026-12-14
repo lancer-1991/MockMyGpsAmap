@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">לעג בשתיקה</string>
+    <string name="pref_settings_title">הגדרות</string>
+    <string name="pref_purpose_array_names_1">תפקיד קבוע</string>
+    <string name="pref_purpose_array_names_2">יעד הטיול</string>
+    <string name="pref_purpose_title">מטרה</string>
+    <string name="pref_purpose_summary">בחר מטרה..</string>
+    <string name="pref_force_start_title">הפעלה בכוח</string>
+    <string name="pref_force_start_summary_on" >הפעל את שירות הדמיית הבדיקות בשקט.</string>
+    <string name="pref_force_start_summary_off">פתח את האפליקציה כדי להפעיל את שירות הדמיית הנתונים באופן ידני.</string>
+    <string name="pref_trip_duration_seconds_title">משך הטיול (שניות)).</string>
+    <string name="pref_trip_duration_seconds_summary">מספר השניות שנדרש להפעלת סימולציית נסיעה עד להגעה ליעד:</string>
+</resources>

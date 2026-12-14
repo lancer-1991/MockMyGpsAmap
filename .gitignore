@@ -1,0 +1,51 @@
+# Node.js dev-dependencies
+node_modules/
+
+# debug output from Android string translator
+android-studio-project/Mock-my-GPS/src/withAllLanguageTranslations/res/debug.en.txt
+
+# Android generated
+bin
+gen
+obj
+lint.xml
+
+# IntelliJ IDEA
+.idea
+*.iml
+*.ipr
+*.iws
+classes
+gen-external-apklibs
+
+# Gradle
+.gradle
+build
+buildout
+out
+
+# Other
+.DS_Store
+local.properties
+
+# Local AMap integration
+.local/
+.toolchain/
+.dependencies/
+output/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+amap-key.txt
+*.apk
+*.aab
+*.idsig
+*.jsonl
+*.log
+__pycache__/
+*.py[cod]
+/TEST-RESULTS.md

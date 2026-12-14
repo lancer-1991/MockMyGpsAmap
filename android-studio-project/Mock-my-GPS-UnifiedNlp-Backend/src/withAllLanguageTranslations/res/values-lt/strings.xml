@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Išjuok mane GPS UnifiedNlp Užkulisiai</string>
+    <string name="locationservice_permission_label">Išjuok mane GPS UnifiedNlp Vietos nustatymo paslauga</string>
+    <string name="locationservice_permission_description">„Signature Level“ leidimas, reikalingas „Mock my“ GPS teikti informaciją apie buvimo vietą savo UnifiedNlp Užkulisiai.</string>
+    <string name="backendservice_summary">Panaudojimas "Išjuok mane GPS" kaip užkulisinis vietos nustatymo paslaugos teikėjas, kol jo paslauga veikia.</string>
+    <string name="pref_settings_title">Nustatymai</string>
+    <string name="pref_timeadvance_title">Laiko poslinkis (ms).</string>
+    <string name="pref_timeadvance_summary">Milisekundžių skaičius, pridedamas prie visų buvimo vietos atnaujinimų laiko žymos. Pakankamai didelė reikšmė turėtų užtikrinti, kad, kol veikia imitavimo funkcija, visi kiti užkulisiniai teikėjai būtų ignoruojami:</string>
+</resources>

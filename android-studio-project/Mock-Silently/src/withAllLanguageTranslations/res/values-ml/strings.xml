@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">നിശ്ശബ്ദമായി അനുകരിക്കുക</string>
+    <string name="pref_settings_title">ക്രമീകരണങ്ങൾ</string>
+    <string name="pref_purpose_array_names_1">സ്ഥിരമായ സ്ഥാനം</string>
+    <string name="pref_purpose_array_names_2">യാത്രാ ലക്ഷ്യസ്ഥാനം</string>
+    <string name="pref_purpose_title">ഉദ്ദേശ്യം</string>
+    <string name="pref_purpose_summary">ഉദ്ദേശ്യം തിരഞ്ഞെടുക്കുക..</string>
+    <string name="pref_force_start_title">ബലമായി തുടങ്ങുക</string>
+    <string name="pref_force_start_summary_on" >മോക്കിംഗ് സേവനം നിശ്ശബ്ദമായി ആരംഭിക്കുക.</string>
+    <string name="pref_force_start_summary_off">മാക്കിംഗ് സേവനം നേരിട്ട് ആരംഭിക്കുന്നതിന് ആപ്പ് തുറക്കുക.</string>
+    <string name="pref_trip_duration_seconds_title">യാത്രാ സമയം (സെക്കൻഡുകൾ)).</string>
+    <string name="pref_trip_duration_seconds_summary">ലക്ഷ്യസ്ഥാനത്ത് എത്തുന്നതിന് മുൻപ് ഒരു ട്രിപ്പ് സിമുലേഷൻ പ്രവർത്തിക്കാൻ എടുക്കുന്ന സെക്കൻഡുകളുടെ എണ്ണം:</string>
+</resources>
