@@ -1,10 +1,16 @@
 # Mock My GPS for Android · AMap edition
 
-[简体中文](README-AMap.md) · [Original project](README-UPSTREAM.md) · [GPL-2.0](LICENSE.txt)
+[简体中文](README-AMap.md) · [Original project](README-UPSTREAM.md) · [GPL-2.0](LICENSE.txt) · [Contributing](CONTRIBUTING.md) · [v2.5.3-amap.3](CHANGELOG.md)
 
 Search for a place on AMap, fine-tune the pin, and use the result to test how an Android app responds to a change of location. This edition builds on Warren Bank’s [Android-Mock-Location](https://github.com/warren-bank/Android-Mock-Location/tree/142eb1b0262a3a17a34bc8266ca306c317e853b0).
 
 The app uses Android’s standard mock location APIs. It runs without root, and Android marks the resulting locations as simulated. The AMap picker and setup screens use Simplified Chinese. The guide below pairs the controls with their English meanings.
+
+## Try the offline checks
+
+The [runner](examples/offline.py) compiles Java fixtures in a temporary directory without an Android SDK, device or AMap key. A synthetic offset should invert within 0.01 m. This tolerance describes the test function, not phone accuracy. Cancelling setup must leave positioning stopped, and a completed request may only be consumed once.
+
+See [test instructions](CONTRIBUTING.md).
 
 ## Pick a test location
 

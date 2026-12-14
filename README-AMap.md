@@ -1,8 +1,22 @@
 # 模拟我的GPS·高德版
 
-[English](README.md) · [上游项目说明](README-UPSTREAM.md) · [GPL-2.0 许可证](LICENSE.txt)
+[English](README.md) · [上游项目说明](README-UPSTREAM.md) · [GPL-2.0 许可证](LICENSE.txt) · [Contributing](CONTRIBUTING.md) · [v2.5.3-amap.3](CHANGELOG.md)
 
 本项目基于 Warren Bank 的 [Android-Mock-Location service/v02.05.03](https://github.com/warren-bank/Android-Mock-Location/tree/142eb1b0262a3a17a34bc8266ca306c317e853b0)，在原版固定位置页增加高德地图选点、地名搜索和首次设置向导。应用使用 Android 标准模拟定位接口，适用于在测试设备上验证位置相关功能。系统会标记模拟位置。
+
+## 无密钥离线示例
+
+用 [Python 脚本](examples/offline.py)在临时目录编译 Java 测试，无需 Android SDK、设备或高德密钥。
+
+| 场景 | 预期结果 |
+| --- | --- |
+| 给虚构点增加固定偏移后反算 | 回到原始点，误差小于 0.01 米 |
+| 用户取消设置，稍后再授权 | 定位保持停止 |
+| 用户主动完成一次设置 | 启动请求只消费一次 |
+
+这里的误差来自合成函数测试，不代表手机定位精度。
+
+运行方式见[贡献指南](CONTRIBUTING.md)。
 
 ## 使用
 
